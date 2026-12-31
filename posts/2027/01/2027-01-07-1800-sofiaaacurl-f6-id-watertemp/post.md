@@ -1,0 +1,16 @@
+# The water temperature each hair type should wash with
+
+**Hook:** the water temperature each hair type should wash with
+
+**Description**
+
+hot shower girl or not? 🚿 #haircare #hairtok #washday #hairtype #hairtips
+
+**Pinned comment:** hot shower girl or not? 🚿
+
+![slide-1.png](slide-1.png)
+![slide-2.png](slide-2.png)
+![slide-3.png](slide-3.png)
+![slide-4.png](slide-4.png)
+![slide-5.png](slide-5.png)
+![slide-6.png](slide-6.png)
